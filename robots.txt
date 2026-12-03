@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dinhhoanmoitruong-jpg.github.io/hqvina-media/sitemap.xml
