@@ -337,7 +337,7 @@ document.getElementById('copy').addEventListener('click',function(){
 (function(){
 var PHONE='84963388885';
 var f=document.getElementById('order');
-var NGUON=(function(){try{var n=new URLSearchParams(location.search).get('nguon')||'';return {fb:'Trang Facebook Hoàn Quy',nhom:'Nhóm Facebook',zalo:'Zalo'}[n]||n.slice(0,30);}catch(e){return '';}})();
+var NGUON=(function(){try{var n=new URLSearchParams(location.search).get('nguon')||'';return {fb:'Trang Facebook Hoàn Quy',nhom:'Nhóm Facebook',zalo:'Zalo',yt:'YouTube HQ Vina'}[n]||n.slice(0,30);}catch(e){return '';}})();
 function msg(){var d=new FormData(f),g=function(k){return (d.get(k)||'').trim()};
  return 'YÊU CẦU BÁO GIÁ TỪ WEBSITE HQ VINA\nHọ tên: '+g('ten')+'\nSĐT: '+g('sdt')+(g('cty')?'\nCông ty: '+g('cty'):'')+'\nTỉnh: '+g('tinh')+'\nMặt hàng: '+g('hang')+'\nSố lượng: '+g('sl')+'\nQuy cách/ghi chú: '+g('ghichu')+(NGUON?'\nNguồn: '+NGUON:'');}
 f.querySelectorAll('[data-send]').forEach(function(btn){btn.addEventListener('click',function(){
